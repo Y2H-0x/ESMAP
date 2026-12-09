@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "esmap"
+version = "0.1.0"
+description = "Educational Nmap CLI for scanning localhost safely"
+requires-python = ">=3.8"
+dependencies = ["python-nmap", "rich"]
+
+[project.scripts]
+esmap = "esmap:main"
+
+[tool.setuptools]
+py-modules = ["esmap"]
+packages = ["ezmap_app"]
