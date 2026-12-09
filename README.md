@@ -42,13 +42,9 @@ sudo apt install nmap
 
 git clone https://github.com/Y2H-0x/ESMAP/
 
-cd ESMAP
-python -m venv venv
-source venv/bin/activate
+cd ESMAP python -m venv venv source venv/bin/activate
 
-python -m pip install -r requirements.txt
-python -m pip install -e .
-esmap
+python -m pip install -r requirements.txt python -m pip install -e . esmap
 
 \`\`\`
 
